@@ -1,4 +1,5 @@
 # Rera Visual
+![Logo](res/rera.ico)
 
 A visual mod for Terraria 1.4.6.2. You start the game as usual, then press one button in `ReraVisual.exe` to load
 the visuals into it. Press it again, or close the window, and they are gone. No game files are changed.
