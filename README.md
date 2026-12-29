@@ -1,68 +1,163 @@
+<div align="center">
+
+<img src="res/logo.png" alt="Rera Visual Logo" width="140" />
+
 # Rera Visual
-![Logo](res/rera.ico)
 
-A visual mod for Terraria 1.4.6.2. You start the game as usual, then press one button in `ReraVisual.exe` to load
-the visuals into it. Press it again, or close the window, and they are gone. No game files are changed.
+**Client-side visual mod for Terraria 1.4.6.2 — attach cleanly to the running game, customize your sky, winter effects, character, and visuals in a Liquid Glass menu, and detach without touching game files.**
 
-![The in-game menu](docs/menu.png)
+[![English](https://img.shields.io/badge/lang-English-FF387C?style=flat-square)](README.md)
+[![Українська](https://img.shields.io/badge/lang-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-1E1F26?style=flat-square)](README.uk.md)
+[![Русский](https://img.shields.io/badge/lang-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-1E1F26?style=flat-square)](README.ru.md)
 
-## What is in it
+<p>
+  <a href="https://github.com/MultiVisual/ReraVisual/releases/latest"><img src="https://img.shields.io/github/v/release/MultiVisual/ReraVisual?style=for-the-badge&color=FF387C&label=RELEASE" alt="Latest Release" /></a>
+  <a href="https://github.com/MultiVisual/ReraVisual/releases"><img src="https://img.shields.io/github/downloads/MultiVisual/ReraVisual/total?style=for-the-badge&color=FFB03A&label=DOWNLOADS" alt="Downloads" /></a>
+  <img src="https://img.shields.io/badge/License-All_Rights_Reserved-1E1F26?style=for-the-badge" alt="License" />
+  <img src="https://img.shields.io/badge/Platform-Windows_10%2F11_(x86)-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Stack-C%23_%7C_.NET_4.8_%7C_D3D9-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Tech Stack" />
+</p>
 
-- Full brightness, custom zoom, background off, smooth cursor, crosshair
-- Boxes, names, health and tracers for NPCs, players, items and projectiles
-- Ore and treasure highlighting with a "nearby" panel
-- A custom sky with its own sun, moon, stars, aurora and clouds
-- Winter mode: snowfall, Santa hats, a garland and snow on the panels
-- Character editor: hair, clothes and colours of an existing character
-- Named configs you can save, rename and share
-- 15 colour themes
+**[Download](#download)** • **[Showcase](#showcase)** • **[Features](#features)** • **[Quick Start](#quick-start)** • **[Build](#build)** • **[Architecture](#architecture)** • **[Community](#community)**
 
-The interface is in Russian.
+</div>
 
-## Using it
+---
 
-1. Download `ReraVisual_v1.zip` from [Releases](../../releases) and unpack it anywhere.
-2. Start Terraria and wait for the main menu.
-3. Run `ReraVisual.exe` and press the button.
-4. Open the menu in game with `Insert` (you can bind another key).
+<a id="download"></a>
+## ⬇️ Download
 
-You need your own copy of Terraria 1.4.6.2 and .NET Framework 4.8, which Windows 10 and 11 already have.
+<div align="center">
 
-<img src="docs/window.png" alt="The program window" width="360">
+<a href="https://github.com/MultiVisual/ReraVisual/releases/latest">
+  <img src="https://img.shields.io/badge/Download_Latest_Release-ReraVisual_v1.zip_(v1.0.0)-FF387C?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
+</a>
 
-The program is not code signed and it injects itself into the running game, so SmartScreen or an antivirus may warn
-about it. The box and ore highlighting give a real advantage: keep them to single player, or to servers where
-everyone is fine with it.
+</div>
 
-## Configs
+<br />
 
-Current settings and saved configs live in `%AppData%\MultiVisuals\ReraVisual`. A file from the `configs` folder can
-be handed to a friend. The log, `FoxVisuals.log`, is written to the game folder.
+| Artifact | Platform | Size | Requirements |
+| :--- | :--- | :--- | :--- |
+| **`ReraVisual_v1.zip`** | Windows 10 / 11 (x86 game process) | ~0.58 MB | Terraria 1.4.6.2 • .NET Framework 4.8 (pre-installed on Windows 10/11) |
 
-![Config manager](docs/configs.png)
+> [!WARNING]
+> **Fair-play notice:** Ore, treasure, box, and tracer highlights provide a gameplay advantage. Keep those features to **single-player** or private servers where everyone agrees to use them.
 
-## Building
+> [!IMPORTANT]
+> `ReraVisual.exe` is not code-signed and attaches into the running `Terraria.exe` process, so SmartScreen or antivirus tools may warn. You can inspect the source and build it yourself with the .NET SDK.
 
-Needs the .NET SDK, the XNA 4.0 redistributable (Terraria installs it) and your own `Terraria.exe`.
+---
+
+<a id="showcase"></a>
+## 🖼️ Showcase
+
+<div align="center">
+  <img src="docs/menu.png" alt="Rera Visual in-game menu" width="820" />
+  <p><em>In-game Liquid Glass menu rendered with a custom Direct3D 9 backend</em></p>
+</div>
+
+| Launcher Window | Config Manager |
+| :---: | :---: |
+| <img src="docs/window.png" width="320" alt="Launcher window" /> | <img src="docs/configs.png" width="460" alt="Config manager" /> |
+
+---
+
+<a id="features"></a>
+## ✨ Key Features
+
+- **⚡ Clean Attach & Detach** — Loads into the running game with a single button click and cleanly unsubscribes all hooks when toggled off or closed. Zero game files modified.
+- **💡 Visual Comfort** — Full brightness, custom zoom, background toggle, smooth cursor, and customizable crosshair.
+- **🎯 Entity & Ore Tracking** — Boxes, names, health bars, and tracers for NPCs, players, items, and projectiles, plus ore & treasure highlighting with a **"nearby"** HUD panel.
+- **🌌 Custom Sky Engine** — Replace the sky with custom sun, moon, stars, northern aurora, and clouds.
+- **❄️ Winter Mode** — Falling snow, Santa hats, decorative garland, and snow caps on menu panels.
+- **👤 Live Character Editor** — Tweak hair, clothes, and colors of an existing character directly in-game.
+- **🎨 15 Liquid Glass Themes & Shareable Configs** — Save, load, rename, and share named config files across friends.
+
+> [!TIP]
+> The in-game UI and launcher are in **Russian**.
+
+---
+
+<a id="quick-start"></a>
+## 🚀 Quick Start & Usage
+
+1. Download **`ReraVisual_v1.zip`** from [Releases](https://github.com/MultiVisual/ReraVisual/releases/latest) and extract it anywhere.
+2. Launch **Terraria 1.4.6.2** and wait on the main menu.
+3. Run **`ReraVisual.exe`** and press the attach button.
+4. Press **`Insert`** in-game to open or close the menu (rebindable inside the menu).
+
+| Control | Action |
+| :--- | :--- |
+| **`Insert`** (rebindable) | Toggle the in-game Liquid Glass menu |
+| **Launcher Button / Close** | Attach or cleanly detach visuals (restores cursor, lighting, sky, and zoom) |
+
+<details>
+<summary><b>📁 Configs & Log Locations</b></summary>
+
+| Path | Contents |
+| :--- | :--- |
+| `%AppData%\MultiVisuals\ReraVisual` | Current settings |
+| `%AppData%\MultiVisuals\ReraVisual\configs\` | Named config files you can share with friends |
+| `<Terraria Folder>\FoxVisuals.log` | Runtime log file |
+
+</details>
+
+---
+
+<a id="build"></a>
+## 🛠️ Build from Source
+
+Requires the **.NET SDK**, the **XNA 4.0 redistributable** (installed with Terraria), and your own copy of **`Terraria.exe`**.
 
 ```powershell
+# Extract ReLogic.dll from your own Terraria.exe into refs\
 .\tools\get-relogic.ps1 -GameDir "D:\Games\Terraria"
+
+# Build ReraVisual.exe -> bin\ReraVisual.exe
 dotnet build -p:GameDir="D:\Games\Terraria"
 ```
 
-Leave out the folder if the game is in the default Steam location. The result is `bin\ReraVisual.exe`.
+> [!TIP]
+> If Terraria is installed in the default Steam directory (`C:\Program Files (x86)\Steam\steamapps\common\Terraria`), you can omit `-GameDir`.
 
-## How it works
+---
 
-The window copies its own exe to a temporary folder and starts a thread in the game that asks the already running
-.NET runtime to load it (`src/Injector.cs`). Inside, `src/Payload.cs` subscribes to the game's public draw and update
-events. Removing the visuals unsubscribes them and puts back the cursor, lighting, sky and zoom. The loaded code
-itself stays in memory until the game is closed, because .NET cannot unload it.
+<a id="architecture"></a>
+## 🧠 Architecture
 
-The menu is drawn with a small Direct3D 9 renderer of its own (`src/Rera`).
+The WinForms launcher (`src/StartWindow.cs`) copies the executable to a temp folder and spawns a thread in `Terraria.exe` that loads it into the running CLR (`src/Injector.cs`). `src/Payload.cs` subscribes to the game's public draw and update events, and removes those subscriptions plus restores lighting, sky, cursor, and zoom on detach. The loaded assembly remains in memory until the game exits because .NET Framework cannot unload a loaded assembly from the default AppDomain.
 
-## Credits
+The menu and overlays are powered by a lightweight custom **Direct3D 9** renderer inside `src/Rera/` (`Draw.cs`, `Glass.cs`, `Kit.cs`).
 
-- Icons: [Font Awesome 5 Free](https://fontawesome.com) Solid, SIL OFL 1.1.
-- Terraria is a game by Re-Logic. This project is not affiliated with or endorsed by them, and ships none of the
-  game's code. Screenshots show the game with the mod on.
+<details>
+<summary><b>📂 Source Layout (<code>src/</code>)</b></summary>
+
+| Files | Responsibility |
+| :--- | :--- |
+| `StartWindow.cs`, `Injector.cs` | Liquid Glass launcher window & CLR attach logic |
+| `Payload.cs`, `Overlay.cs`, `Hud.cs` | Game event hooks, overlay drawing, HUD panels |
+| `Menu.cs`, `Ui.cs`, `Rera/Draw.cs`, `Rera/Glass.cs`, `Rera/Kit.cs` | Custom D3D9 Liquid Glass UI renderer & widgets |
+| `Config.cs`, `Configs.cs`, `Profiles.cs` | Settings persistence & named config manager |
+| `Esp.cs`, `Character.cs`, `Sky.cs`, `Winter.cs`, `Fx.cs`, `Gfx.cs`, `Gen.cs` | Tracking, character editor, sky, winter effects, graphics |
+
+</details>
+
+---
+
+<a id="community"></a>
+## 🌐 Links & Community
+
+<div align="center">
+
+[![MultiVisual Profile](https://img.shields.io/badge/MultiVisual-GitHub_Profile-181717?style=for-the-badge&logo=github)](https://github.com/MultiVisual)
+[![Report Bug](https://img.shields.io/badge/Issues-Report_Bug-E60039?style=for-the-badge&logo=github)](https://github.com/MultiVisual/ReraVisual/issues/new)
+[![Font Awesome](https://img.shields.io/badge/Icons-Font_Awesome_5_Free-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)](https://fontawesome.com)
+
+</div>
+
+---
+
+<div align="center">
+  <sub>Unofficial fan project — not affiliated with or endorsed by Re-Logic. Ships none of Terraria's code. Icons: Font Awesome 5 Free Solid (SIL OFL 1.1).</sub>
+</div>
