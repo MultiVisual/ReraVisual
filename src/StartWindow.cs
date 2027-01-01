@@ -87,7 +87,7 @@ namespace FoxVisuals
             Color a = Enabled ? From : Color.FromArgb(34, 255, 255, 255), b = Enabled ? To : a;
             using (var path = Shape.Round(inset + 0.5f, inset + 0.5f, w - 1, h - 1, r))
             using (var brush = new LinearGradientBrush(new RectangleF(0, 0, Width, Height), a, b, 0f)) g.FillPath(brush, path);
-            using (var path = Shape.Round(inset + 3, inset + 2, w - 6, h * 0.48f, h * 0.24f))
+            using (var path = Shape.Round(inset + r * 0.42f, inset + 2, w - r * 0.84f, h * 0.46f, h * 0.23f))
             using (var brush = new LinearGradientBrush(new RectangleF(0, inset, Width, h * 0.5f + 2), Color.FromArgb(hot && Enabled ? 120 : 76, 255, 255, 255), Color.FromArgb(6, 255, 255, 255), 90f))
                 if (Enabled) g.FillPath(brush, path);
             Shape.Rim(g, inset, inset, w, h, r, Enabled ? 220 : 90);
@@ -96,7 +96,7 @@ namespace FoxVisuals
         }
     }
 
-    /// <summary>The window: warm blurred lights, a glass card, the logo and one button that attaches or removes the visuals.</summary>
+    /// <summary>The window: warm blurred lights, a glass card, the logo and a button that attaches or removes the visuals, and our links.</summary>
     class MainWindow : Form
     {
         [DllImport("dwmapi.dll")] static extern int DwmSetWindowAttribute(IntPtr window, int attribute, ref int value, int size);
@@ -128,15 +128,27 @@ namespace FoxVisuals
             BackColor = Back;
             DoubleBuffered = true;
 
-            button.SetBounds(P(40), P(338), P(380), P(50));
+            button.SetBounds(P(40), P(334), P(380), P(50));
             button.Under = Scenery;
             button.Font = normal;
             button.Click += OnButton;
             Controls.Add(button);
 
+            // our links: two pills of one size above the main button, together as wide as it is
+            AddLink(new LinkButton("Discord", Marks.Discord, Color.FromArgb(88, 101, 242), k), P(40), Links.OpenDiscord);
+            AddLink(new LinkButton("GitHub", Marks.GitHub, Color.FromArgb(62, 66, 78), k), P(234), Links.OpenGitHub);
+
             timer.Tick += delegate { RefreshState(); };
             timer.Start();
             RefreshState();
+        }
+
+        void AddLink(LinkButton link, int x, Action open)
+        {
+            link.SetBounds(x, P(284), P(186), P(40));
+            link.Under = Scenery;
+            link.Click += delegate { open(); };
+            Controls.Add(link);
         }
 
         void RefreshState()
@@ -170,6 +182,7 @@ namespace FoxVisuals
             catch (Exception x) { error = "Непредвиденная ошибка: " + x.Message; }
             busy = false;
             RefreshState();
+            if (!leave && error == null) Links.FirstConnect();
             if (closing) Close(); // the window was closed while connecting
         }
 
@@ -256,7 +269,7 @@ namespace FoxVisuals
             Write(g, error ?? (game == 0 ? "Запусти Terraria как обычно и дождись главного меню. Программа найдёт её сама."
                     : connected ? "Insert или своя клавиша открывает меню. Кнопка ниже убирает визуалы, игра продолжает работать. Если закрыть это окно, они тоже уберутся."
                     : "Дождись главного меню и нажми кнопку: визуалы подключатся к уже запущенной игре."),
-                small, error != null ? Color.FromArgb(255, 150, 130) : Muted, P(42), P(216), P(378), P(108));
+                small, error != null ? Color.FromArgb(255, 150, 130) : Muted, P(42), P(216), P(378), P(64));
         }
 
         static void Write(Graphics g, string text, Font font, Color color, int x, int y, int w, int h)

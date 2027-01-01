@@ -31,7 +31,7 @@
 <div align="center">
 
 <a href="https://github.com/MultiVisual/ReraVisual/releases/latest">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%B5%D0%BB%D0%B8%D0%B7-ReraVisual_v1.zip_(v1.0.0)-FF387C?style=for-the-badge&logo=github&logoColor=white" alt="Скачать последний релиз" />
+  <img src="https://img.shields.io/badge/%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%B5%D0%BB%D0%B8%D0%B7-ReraVisual_v1.1.zip_(v1.1.0)-FF387C?style=for-the-badge&logo=github&logoColor=white" alt="Скачать последний релиз" />
 </a>
 
 </div>
@@ -40,7 +40,7 @@
 
 | Файл | Платформа | Размер | Требования |
 | :--- | :--- | :--- | :--- |
-| **`ReraVisual_v1.zip`** | Windows 10 / 11 (x86 процесс игры) | ~0.58 MB | Terraria 1.4.6.2 • .NET Framework 4.8 (уже есть в Windows 10/11) |
+| **`ReraVisual_v1.1.zip`** | Windows 10 / 11 (x86 процесс игры) | ~0.60 MB | Terraria 1.4.6.2 • .NET Framework 4.8 (уже есть в Windows 10/11) |
 
 > [!WARNING]
 > **Честная игра:** Подсветка руд, сокровищ, рамки и трейсеры дают реальное преимущество. Используйте их только в **одиночной игре** или на приватных серверах, где все с этим согласны.
@@ -83,10 +83,12 @@
 <a id="quick-start"></a>
 ## 🚀 Быстрый старт
 
-1. Скачайте **`ReraVisual_v1.zip`** со страницы [Releases](https://github.com/MultiVisual/ReraVisual/releases/latest) и распакуйте в любую папку.
+1. Скачайте **`ReraVisual_v1.1.zip`** со страницы [Releases](https://github.com/MultiVisual/ReraVisual/releases/latest) и распакуйте в любую папку.
 2. Запустите **Terraria 1.4.6.2** и дождитесь главного меню.
 3. Запустите **`ReraVisual.exe`** и нажмите кнопку подключения.
 4. Нажмите **`Insert`** в игре, чтобы открыть меню (клавишу можно сменить).
+
+В окне также есть кнопки **Discord** и **GitHub**. При первом подключении визуалов на ПК в браузере один раз откроются приглашение в Discord и профиль GitHub; дальше ничего само не открывается.
 
 | Клавиша | Действие |
 | :--- | :--- |
@@ -161,5 +163,5 @@ dotnet build -p:GameDir="D:\Games\Terraria"
 ---
 
 <div align="center">
-  <sub>Неофициальный фанатский проект — не связан с Re-Logic и не содержит кода игры. Иконки: Font Awesome 5 Free Solid (SIL OFL 1.1).</sub>
+  <sub>Неофициальный фанатский проект — не связан с Re-Logic и не содержит кода игры. Иконки: Font Awesome 5 Free Solid (SIL OFL 1.1), Simple Icons (CC0).</sub>
 </div>
