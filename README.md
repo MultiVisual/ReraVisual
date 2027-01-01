@@ -31,7 +31,7 @@
 <div align="center">
 
 <a href="https://github.com/MultiVisual/ReraVisual/releases/latest">
-  <img src="https://img.shields.io/badge/Download_Latest_Release-ReraVisual_v1.1.zip_(v1.1.0)-FF387C?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
+  <img src="https://img.shields.io/badge/Download_Latest_Release-ReraVisual.exe_(v1.1.0)-FF387C?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release" />
 </a>
 
 </div>
@@ -40,7 +40,7 @@
 
 | Artifact | Platform | Size | Requirements |
 | :--- | :--- | :--- | :--- |
-| **`ReraVisual_v1.1.zip`** | Windows 10 / 11 (x86 game process) | ~0.60 MB | Terraria 1.4.6.2 • .NET Framework 4.8 (pre-installed on Windows 10/11) |
+| **`ReraVisual.exe`** | Windows 10 / 11 (x86 game process) | ~0.79 MB | Terraria 1.4.6.2 • .NET Framework 4.8 (pre-installed on Windows 10/11) |
 
 > [!WARNING]
 > **Fair-play notice:** Ore, treasure, box, and tracer highlights provide a gameplay advantage. Keep those features to **single-player** or private servers where everyone agrees to use them.
@@ -83,7 +83,7 @@
 <a id="quick-start"></a>
 ## 🚀 Quick Start & Usage
 
-1. Download **`ReraVisual_v1.1.zip`** from [Releases](https://github.com/MultiVisual/ReraVisual/releases/latest) and extract it anywhere.
+1. Download **`ReraVisual.exe`** from [Releases](https://github.com/MultiVisual/ReraVisual/releases/latest) and put it anywhere.
 2. Launch **Terraria 1.4.6.2** and wait on the main menu.
 3. Run **`ReraVisual.exe`** and press the attach button.
 4. Press **`Insert`** in-game to open or close the menu (rebindable inside the menu).

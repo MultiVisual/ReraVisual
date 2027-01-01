@@ -31,7 +31,7 @@
 <div align="center">
 
 <a href="https://github.com/MultiVisual/ReraVisual/releases/latest">
-  <img src="https://img.shields.io/badge/%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8_%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%96%D0%B9_%D1%80%D0%B5%D0%BB%D1%96%D0%B7-ReraVisual_v1.1.zip_(v1.1.0)-FF387C?style=for-the-badge&logo=github&logoColor=white" alt="Завантажити останній реліз" />
+  <img src="https://img.shields.io/badge/%D0%97%D0%B0%D0%B2%D0%B0%D0%BD%D1%82%D0%B0%D0%B6%D0%B8%D1%82%D0%B8_%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BD%D1%96%D0%B9_%D1%80%D0%B5%D0%BB%D1%96%D0%B7-ReraVisual.exe_(v1.1.0)-FF387C?style=for-the-badge&logo=github&logoColor=white" alt="Завантажити останній реліз" />
 </a>
 
 </div>
@@ -40,7 +40,7 @@
 
 | Файл | Платформа | Розмір | Вимоги |
 | :--- | :--- | :--- | :--- |
-| **`ReraVisual_v1.1.zip`** | Windows 10 / 11 (x86 процес гри) | ~0.60 MB | Terraria 1.4.6.2 • .NET Framework 4.8 (вже є у Windows 10/11) |
+| **`ReraVisual.exe`** | Windows 10 / 11 (x86 процес гри) | ~0.79 MB | Terraria 1.4.6.2 • .NET Framework 4.8 (вже є у Windows 10/11) |
 
 > [!WARNING]
 > **Чесна гра:** Підсвітка руд, скарбів, рамки та трейсери дають реальну перевагу. Використовуйте їх лише в **одиночній грі** або на приватних серверах, де всі з цим згодні.
@@ -83,7 +83,7 @@
 <a id="quick-start"></a>
 ## 🚀 Швидкий старт
 
-1. Завантажте **`ReraVisual_v1.1.zip`** зі сторінки [Releases](https://github.com/MultiVisual/ReraVisual/releases/latest) і розпакуйте в будь-яку папку.
+1. Завантажте **`ReraVisual.exe`** зі сторінки [Releases](https://github.com/MultiVisual/ReraVisual/releases/latest) і покладіть у будь-яку папку.
 2. Запустіть **Terraria 1.4.6.2** і дочекайтеся головного меню.
 3. Відкрийте **`ReraVisual.exe`** і натисніть кнопку підключення.
 4. Натисніть **`Insert`** у грі, щоб відкрити меню (клавішу можна змінити).
